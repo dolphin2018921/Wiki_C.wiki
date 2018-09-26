@@ -1,4 +1,3 @@
-# Home
 # 中文版WiKi
 # WiKi for English Version
 
